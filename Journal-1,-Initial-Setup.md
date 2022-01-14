@@ -32,8 +32,18 @@ Actual time: 1 hour
 A wiki was successfully set up and Docker was successfully installed! The container is able to load properly locally via `localhost:8787`
 
 ## Conclusions
+
+Wikis are essential for understanding and replicating in regular software development. This task also showed the versatility and ease of installation of docker. With containers like this, something as robust as Rstudio can be used and tested in many different places.
+
 ## Next Steps
 
-* Remember to always 
-* We do not have to worry about ARM related hiccups that occur with M1 macs, as this is an Intel machine. Be careful to not accidentally use items intended for ARM use.
+Next, we must finish the rest of the R prep. This includes creating our first notebook within the RStudio container. 
+
 ## References
+
+
+Isserlin, R. (2019). BCB420 - Computational System Biology. Github.Io. https://bcb420-2022.github.io/General_course_prep/
+
+Steipe, B. (2020). R Basics. Github.Io. https://bcb420-2022.github.io/R_basics
+
+
