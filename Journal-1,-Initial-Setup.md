@@ -23,13 +23,17 @@ Actual time: 1 hour
 `docker run -e PASSWORD=changeit --rm \
   -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
   risserlin/bcb420-base-image:winter2022`
-4. On a browser, localhost:8787 was visited to confirm successful installation. 
+
+
+4. On a browser, `localhost:8787` was visited to confirm successful installation. 
 
 ## Results
 
-A wiki was successfully set up and Docker was successfully installed, with the installed container running without issues. 
+A wiki was successfully set up and Docker was successfully installed! The container is able to load properly locally via `localhost:8787`
+
 ## Conclusions
 ## Next Steps
 
-We do not have to worry about ARM related hiccups that occur with M1 macs, as this is an Intel machine. Be careful to not accidentally use items intended for ARM use.
+* Remember to always 
+* We do not have to worry about ARM related hiccups that occur with M1 macs, as this is an Intel machine. Be careful to not accidentally use items intended for ARM use.
 ## References
