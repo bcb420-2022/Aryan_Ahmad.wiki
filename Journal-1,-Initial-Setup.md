@@ -7,7 +7,7 @@ Actual time: 1 hour
  
 # Procedure
 
-### Setting up Github-related tasks
+### Setting up Wiki Related tasks
 
 1. An issue was raised and invitations were received for allowed access to the repository
 2. Wiki homepage was created using basic markdown
@@ -29,7 +29,7 @@ Actual time: 1 hour
 
 # Results
 
-A wiki was successfully set up and Docker was successfully installed! The container is able to load properly locally via `localhost:8787`
+A wiki was successfully set up and Docker was successfully installed! The specified container is able to load properly locally via `localhost:8787`
 
 # Conclusions
 
