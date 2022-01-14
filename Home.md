@@ -3,6 +3,6 @@ Welcome to my wiki! I'm Aryan Ahmad, a 4th year Bioinformatics and Computational
 All Journals
 -------
 
-* [[Journal 1 - Initial Setup]] 
+* [[Journal 1, Initial Setup]] 
 
 
