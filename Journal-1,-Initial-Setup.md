@@ -1,11 +1,11 @@
-## Objective
+# Objective
 To setup foundations for the rest of the course - by setting up this wiki, getting started on journals, and installing Docker on our machine.
 
 Estimated time: 1 hour
 
 Actual time: 1 hour
  
-## Procedure
+# Procedure
 
 ### Setting up Github-related tasks
 
@@ -27,19 +27,19 @@ Actual time: 1 hour
 
 4. On a browser, `localhost:8787` was visited to confirm successful installation. 
 
-## Results
+# Results
 
 A wiki was successfully set up and Docker was successfully installed! The container is able to load properly locally via `localhost:8787`
 
-## Conclusions
+# Conclusions
 
 Wikis are essential for understanding and replicating in regular software development. This task also showed the versatility and ease of installation of docker. With containers like this, something as robust as Rstudio can be used and tested in many different places.
 
-## Next Steps
+# Next Steps
 
 Next, we must finish the rest of the R prep. This includes creating our first notebook within the RStudio container. 
 
-## References
+# References
 
 
 Isserlin, R. (2019). BCB420 - Computational System Biology. Github.Io. https://bcb420-2022.github.io/General_course_prep/
