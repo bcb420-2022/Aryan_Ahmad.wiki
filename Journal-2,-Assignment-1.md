@@ -59,7 +59,7 @@ Overall, I learned a lot and was successful. My next steps is to understand erro
 
 Isserlin, R. (2022). Lecture 4 - Data Exploration and Normalization. Retrieved from Quercus website: https://q.utoronto.ca/courses/248455/files/19273570?module_item_id=3476594
 
-Isserlin, R. (2022). Lecture 5 - Data Exploration and ID Mapping. Retrieved from Quercus website: https://q.utoronto.ca/courses/248455/files/18120883?module_item_id=3463354
+Isserlin, R. (2022). Lecture 3 - Finding and Expressing Data. Retrieved from Quercus website: https://q.utoronto.ca/courses/248455/files/18120910?module_item_id=3210846
 
 Linsley, P. S., Greenbaum, C. J., Rosasco, M., Presnell, S., Herold, K. C., & Dufort, M. J. (2019). Elevated T cell levels in peripheral blood predict poor clinical response following rituximab treatment in new-onset type 1 diabetes. Genes and Immunity, 20(4), 293–307. doi:10.1038/s41435-018-0032-1
 
