@@ -1,6 +1,6 @@
 # Objective
 
-Assignment 1 allowed us to choose an experiment dataset, and process it by cleaning, normalizing, and mapping the relevant parts
+Assignment 1 allowed us to choose an experiment dataset, and process it by cleaning, normalizing, and mapping the relevant parts. Here, I mainly wanted to talk about any issues I faced, which I outlined in the results portion.
 
 # Procedure 
 
