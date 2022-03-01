@@ -4,6 +4,8 @@ All Journals
 -------
 
 * [[Journal 1, Initial Setup]] 
-* [[Journal 2, Assignment 1]] 
+* [[Journal 2, Assignment 1]]
+* [[Journal 3, Annotations]] 
+
 
 
