@@ -8,6 +8,7 @@ All Journals
 * [[Journal 3, Annotations]]
 * [[Journal 4, G:Profiler]]
 * [[Journal 5, Assignment 2]]
+* [[Journal 6, GSEA]]
 
 
 
